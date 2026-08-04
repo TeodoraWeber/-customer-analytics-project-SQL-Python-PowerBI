@@ -1,7 +1,9 @@
 # Customer Shopping Behavior Analysis: End-to-End Data Analytics Workflow
 
-https://github.com/TeodoraWeber/customer-behavior-analysis-sql-python-powerbi.git
+
 📌 Project Overview
+
+
 This project represents a complete, industry-standard, end-to-end data analytics workflow, designed to mirror the real-world responsibilities of professional analysts in modern business environments. By bridging the gap between raw data and strategic intelligence, this project demonstrates the ability to execute all critical stages of the data lifecycle: 
 •	Data Preparation, Modeling & EDA (Python): Cleaning and transforming raw datasets to ensure data integrity and readiness for analysis. 
 •	Data Analysis (SQL): Simulating business transactions and executing complex queries to extract actionable insights regarding customer segments, loyalty, and purchase drivers. 
