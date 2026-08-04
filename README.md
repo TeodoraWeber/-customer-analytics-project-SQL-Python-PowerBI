@@ -25,7 +25,7 @@ They are seeking to identify the specific factors—such as discounts, reviews, 
 ### 1. Setup
 * **Clone the repository:**
   ```bash
-  git clone https://github.com](https://github.com](https://github.com/TeodoraWeber/customer-behavior-analysis-sql-python-powerbi.git
+  git clone https://github.com/TeodoraWeber/customer-behavior-analysis-sql-python-powerbi.git
   ```
 * **Access the project folder:**
   ```bash
