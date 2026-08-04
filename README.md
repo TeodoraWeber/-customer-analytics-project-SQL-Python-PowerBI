@@ -25,12 +25,13 @@ They are seeking to identify the specific factors—such as discounts, reviews, 
 ### 1. Setup
 * **Clone the repository:**
   ```bash
-  git clone https://github.com/TeodoraWeber/customer-behavior-analysis-sql-python-powerbi.git
+  git clone https://github.com
   ```
 * **Access the project folder:**
   ```bash
   cd customer-behavior-analysis-sql-python-powerbi
   ```
+
 
 ### 2. Data Preparation & Exploration
 * Open the `Customer_Shopping_Behavior_Analysis.ipynb` notebook to perform data import, exploratory data analysis, and cleaning. 
