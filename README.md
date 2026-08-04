@@ -29,7 +29,7 @@ They are seeking to identify the specific factors—such as discounts, reviews, 
   ```
 * **Access the project folder:**
   ```bash
-  cd Customer_Shopping_Behavior_Analysis
+  cd customer-behavior-analysis-sql-python-powerbi
   ```
 
 ### 2. Data Preparation & Exploration
